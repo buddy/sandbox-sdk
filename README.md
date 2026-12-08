@@ -1,5 +1,7 @@
 # Buddy Sandbox SDK
 
+[![Featured in Awesome AI Agents](https://img.shields.io/badge/Featured_in-Awesome_AI_Agents-2ea44f)](https://github.com/NipunaRanasinghe/awesome-ai-agents)
+
 TypeScript SDK for managing Buddy sandboxes - isolated Ubuntu environments for running commands.
 
 ## Installation
